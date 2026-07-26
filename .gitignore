@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.zip
+*.tar.gz
+outputs/
+figures/
+results/
+data/
+.DS_Store
